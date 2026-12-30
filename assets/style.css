@@ -80,3 +80,22 @@ footer{background:#e9e8df;border-top:1px solid var(--line);margin-top:0}.foot{di
 @media(max-width:1050px){.brand-kr{display:none}.header-inner{gap:15px}.shell{width:calc(100% - 64px)}nav{gap:18px}.hero{min-height:0}.hero-art{min-height:0;padding:22px}.hero-art img{max-height:430px}}
 @media(max-width:700px){.shell{width:calc(100% - 36px)}.header-inner{flex-direction:column;align-items:flex-start;gap:15px;padding:19px 0 14px;min-height:0}.brand{font-size:19px}.brand-kr{display:block}nav{gap:17px 15px;justify-content:space-between;width:100%}nav a{font-size:10px;letter-spacing:.07em}.hero{grid-template-columns:1fr;gap:25px;padding:40px 0 46px}.hero h1{font-size:90px}.hero-en{font-size:22px;margin-bottom:20px}.hero-copy .lead{font-size:16px;margin-bottom:18px}.hero-art{padding:20px 20px 12px}.hero-art img{max-height:400px}.section{padding:32px 0 42px}.section-head{align-items:center}.book-grid,.book-grid.two{grid-template-columns:1fr;gap:28px}.cover{aspect-ratio:4/4;padding:24px}.cover img{max-height:100%;max-width:100%}.book-info{padding:14px 0 5px}.split-section{grid-template-columns:1fr;gap:25px}.end-strip{flex-direction:column;align-items:flex-start}.page-heading{padding:45px 0 28px}.page-heading h1{font-size:52px;line-height:1.2}.lead{font-size:16px}.detail{grid-template-columns:1fr;gap:25px}.detail-art{padding:20px;min-height:0}.detail-art img{max-height:460px}.detail h1{font-size:40px}.about-layout,.work-row{grid-template-columns:1fr;gap:25px}.work-row h2{font-size:32px}.about-layout{padding-bottom:45px}.poster-grid{grid-template-columns:1fr;gap:14px}.poster img{max-height:460px}.archive-banner{padding:25px}.archive-banner h2{font-size:70px}.timeline-row{grid-template-columns:78px 1fr;gap:8px 12px}.timeline-row .source{grid-column:2}.foot{grid-template-columns:1fr}.foot-links{gap:22px}.button{gap:15px}.specs div{grid-template-columns:1fr 1.25fr}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Official Studio Blanc logo — shared across the site. */
+.brand{display:inline-block;flex:none;width:128px;height:55.808px;vertical-align:middle;overflow:hidden;text-indent:-9999px;white-space:nowrap;background:url("images/studio-blanc-logo.webp") center/contain no-repeat;text-decoration:none}
+.brand .mark,.brand .brand-kr{display:none}
+.foot .brand{width:108px;height:47.088px}
+@media(max-width:700px){.brand{width:110px;height:47.96px}}
+@media(forced-colors:active){.brand,.foot .brand{width:auto;height:auto;background:none;text-indent:0;overflow:visible;color:CanvasText}}
+
+/* Homepage: the entire original illustration, without cropping or stretching. */
+.hero.hero-spread{display:block;min-height:0;padding:24px 0 55px}
+.hero-spread .hero-art{display:block;min-height:0;padding:0;background:none}
+.hero-spread .hero-art img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.hero-spread .hero-art figcaption{padding:11px 0 0;text-align:right;font-size:11px}
+.hero-spread .hero-copy{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:36px;padding:34px 0 0}
+.hero-spread h1{font-size:clamp(45px,5.7vw,78px);letter-spacing:-.065em;line-height:1.12;margin-bottom:8px}
+.hero-spread .hero-en{margin:0}
+.hero-spread .hero-copy .lead{margin-bottom:16px}
+.hero-spread .hero-heading .eyebrow{margin-bottom:9px}
+@media(max-width:700px){.hero.hero-spread{padding:15px 0 36px}.hero-spread .hero-copy{grid-template-columns:1fr;gap:20px;padding:22px 0 0}.hero-spread h1{font-size:clamp(38px,11vw,56px)}.hero-spread .hero-art figcaption{font-size:10px}.hero-spread .hero-copy .lead{margin-bottom:12px}}
